@@ -1,0 +1,53 @@
+# The Basics of GitHub
+
+## Course overview and learning outcomes
+The goal of this course is to give you a brief introduction to GitHub.  
+We’ll also provide you with materials for further learning and a few ideas to get you started on our platform. 
+
+## Git and GitHub
+**Git** is a distributed Version Control System (VCS).  
+It helps you track changes, collaborate, and share code.  
+**GitHub** brings Git online with an easy-to-use interface, enabling collaboration and project history management.
+
+## Understanding the GitHub flow
+
+- **Repositories** → Project folders with files + history.  
+- **Cloning** → Copy a repo locally to work offline.  
+- **Committing & Pushing** → Save changes and send them to GitHub.  
+
+## GitHub terms to know
+
+- **Repositories** → contain files + README.  
+- **Branches** → experiment safely before merging.  
+- **Forks** → copy someone else’s repo to contribute.  
+- **Pull Requests** → propose changes and get feedback.  
+- **Issues** → track bugs, tasks, or ideas.  
+
+## Your user profile
+
+Showcase your repositories, contributions, and customize with a **profile README**.
+
+## Using Markdown
+
+Markdown lets you style text easily:
+- `#` → Title  
+- `**bold**` → Bold  
+- `*italic*` → Italic  
+- `- list` → Bullet list  
+
+## Engaging with the GitHub community
+
+- **Star repositories** to save favorites.  
+- **Follow users** to see their activity.  
+
+## Optional next steps 
+
+- Open a pull request to show progress.  
+- Create a new Markdown file and experiment.  
+- Personalize your profile README.  
+- Create a new repository and test features.  
+
+## Resources
+
+- Git & GitHub learning resources  
+- GitHub Learning Lab  
